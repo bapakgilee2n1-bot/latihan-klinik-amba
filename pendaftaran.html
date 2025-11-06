@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Klinik Sehat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <div class="brand">KLINIK MAS AMBA</div>
+      <div class="header-image"></div>
+    </div>
+
+    <div class="card-body">
+      <aside class="sidebar">
+        <h3 class="menu-title">MENU</h3>
+        <button class="btn">DAFTAR</button>
+        <button class="btn">CHECK UP</button>
+        <button class="btn">RESEP</button>
+        <div class="image-box"></div>
+      </aside>
+
+      <!-- Form Pendaftaran -->
+      <main class="main">
+        <section class="form-card">
+          <h2 class="form-title">PENDAFTARAN</h2>
+
+          <form>
+            <div class="form-grid">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama lengkap">
+
+              <label for="tgl">Tanggal Lahir</label>
+              <input type="date" id="tgl" name="tgl">
+
+              <label for="usia">Usia</label>
+              <input type="number" id="usia" name="usia">
+
+              <label for="alamat">Alamat</label>
+              <textarea id="alamat" name="alamat" placeholder="Alamat lengkap"></textarea>
+            </div>
+
+            <div class="actions">
+              <button type="submit" class="btn simpan">SIMPAN</button>
+              <button type="reset" class="btn batal">BATAL</button>
+            </div>
+          </form>
+
+          <p class="credit">DR. AMBA </p>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
